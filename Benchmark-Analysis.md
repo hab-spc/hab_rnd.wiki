@@ -34,3 +34,15 @@ deploy_data=/data6/phytoplankton-db/csv/field_2018.csv
 model_dir='/data6/lekevin/hab-master/hab-spc/experiments/proro_run'
 python main.py --mode deploy --batch_size 16 --deploy_data $deploy_data --model_dir $model_dir
 ```
+
+# Creating the density data
+```
+root_dir = 'rawdata' if rel_dir_flag else '/data6/lekevin/hab-master/hab-rnd/rawdata'
+print('Creating density data')
+micro_csv = os.path.join(root_dir, "Micro-all_data.csv")
+image_csv = os.path.join(root_dir, "SPC-all_data.csv".format(spc_v))
+create_density_csv(output_dir=root_dir, micro_csv=micro_csv, image_csv=image_csv,
+                   log_fname='Density17-18-all_data.log',
+                   csv_fname='Density17-18-all_data.csv',
+                   gtruth_available=False)
+```
