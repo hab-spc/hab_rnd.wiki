@@ -15,5 +15,22 @@ output_csv = os.path.join(root_dir, 'experiments/hab_fieldv2/micro_time_period.t
 create_time_period_csv(output_csv=output_csv, micro_csv=micro_csv)
 ```
 
-## Using SPICI
+Below is an example of the query file it will create:
+```
+2018-01-02 08:50:00,2018-01-02 11:50:00,0.03,0.07,SPCP2
+2018-01-08 09:20:00,2018-01-08 12:20:00,0.03,0.07,SPCP2
+2018-01-16 09:06:00,2018-01-16 12:06:00,0.03,0.07,SPCP2
+```
 
+## Using SPICI
+```
+python spc_go.py --search-param-file="$root_dir/experiments/hab_fieldv2/micro_time_period.txt" --image-output-path=/data6/phytoplankton-db/hab_in_situ/hab_field/field_2018 --meta-output-path=/data6/phytoplankton-db/csv/field_2018.csv -d
+```
+The script downloaded 204419 images in 0:05:33.415459 (613 images/sec)
+
+# Deploying the classifier
+```
+deploy_data=/data6/phytoplankton-db/csv/field_2018.csv
+model_dir='/data6/lekevin/hab-master/hab-spc/experiments/proro_run'
+python main.py --mode deploy --batch_size 16 --deploy_data $deploy_data --model_dir $model_dir
+```
