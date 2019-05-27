@@ -29,6 +29,12 @@ python spc_go.py --search-param-file="$root_dir/experiments/hab_fieldv2/micro_ti
 The script downloaded 204419 images in 0:05:33.415459 (613 images/sec)
 
 # Deploying the classifier
+Make sure to have downloaded a pretrained model before using `download_pretrained.py`. This will store the model in your `model` directory of `hab-ml`.
+
+```
+python download_pretrained.py
+```
+Moving on, you can deploy the model
 ```
 deploy_data=/data6/phytoplankton-db/csv/field_2018.csv
 model_dir='/data6/lekevin/hab-master/hab-spc/experiments/proro_run'
