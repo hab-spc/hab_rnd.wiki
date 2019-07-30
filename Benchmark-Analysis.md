@@ -2,6 +2,18 @@
 micro_image.csv
 spc_image.csv
 
+### Naming Convention and File Structure
+When conducting the benchmark analysis, there are four types of files to produce, along with an additional log. An example of such files are given below, included with a naming convention breakdown.
+```
+├── Density-Prorocentrum_20190523-0610.csv
+├── Density-Prorocentrum_20190523-0610.log
+├── LAB-Prorocentrum_20190523-0610.csv
+├── Micro-Prorocentrum_20190523-0610.csv
+└── SPC-Prorocentrum_20190523-0610.csv
+```
+The naming convention should follow `<TYPE>-[<class>|<HAB>]_<START_DATE>-<END_DATE>.csv`
+Types can be the following `[Density, LAB, Micro, SPC]`
+
 # Getting spc_image
 In order to retrieve the spc images for prediction, you can download the images to your directory with spici. In order to use spici, you must provide a list of time periods of when you want to pull images from.
 
