@@ -1,3 +1,10 @@
+# Main procedure to do benchmark analysis
+1) Get microscopy, hab_in_vitro, and hab_in_situ data [summer2019, 2017_2019]
+2) Deploy the model on the hab_in_vitro, hab_in_situ csv file data
+3) Take the predictions and merge it with the csv file
+4) Create a density csv file with all three datapoints
+5) Plot the sampling correlation graph
+
 # Data Preparation
 micro_image.csv
 spc_image.csv
