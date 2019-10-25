@@ -62,6 +62,11 @@ Below is an example of the query file it will create:
 2018-01-16 09:06:00,2018-01-16 12:06:00,0.03,0.07,SPCP2
 ```
 
+Current time period txt files available:
+* `/data6/lekevin/hab-master/hab_rnd/experiments/exp_hab20_summer2019/hab_in_situ/time_period_summer19.txt`
+* `/data6/lekevin/hab-master/hab_rnd/experiments/exp_hab20_2017_2019/time_period_2017_2019.txt`
+These are mostly used for grabbing the hab_in_situ data. Not considered for the in vitro.
+
 ## Using SPICI
 To access the data for the summer2019 data, 0725 data, and 2017_2019 data, run the commands below.
 ```
